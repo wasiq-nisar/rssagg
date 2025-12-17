@@ -7,3 +7,6 @@ RETURNING *;
 
 -- name: GetUserByAPIKey :one
 SELECT * FROM users WHERE api_key = $1;
+
+-- name: GetAllUsers :many
+SELECT * from users;
